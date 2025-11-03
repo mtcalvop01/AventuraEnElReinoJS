@@ -4,3 +4,100 @@
     padding: 0;
 }
 
+/* ----- ESTILO GENERAL ----- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom, #e3f2fd, #ffffff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* ----- CONTENEDOR PRINCIPAL ----- */
+#app {
+  background: white;
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+}
+
+/* ----- TÍTULOS Y TEXTO ----- */
+h1, h2 {
+  color: #333;
+  text-align: center;
+}
+
+p {
+  color: #555;
+  line-height: 1.4em;
+}
+
+/* ----- BOTONES ----- */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  display: inline-block;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+/* ----- INPUTS ----- */
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 80%;
+  margin-top: 10px;
+}
+
+/* ----- TARJETAS DE PRODUCTOS ----- */
+.producto {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  background: #fafafa;
+  transition: all 0.2s;
+}
+
+.producto:hover {
+  background: #f0f8ff;
+}
+
+.producto.seleccionado {
+  background: #d4edda;
+  border-color: #28a745;
+}
+
+/* ----- ÁREA DE RESULTADOS (PRE) ----- */
+pre {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+
+/* ----- BOTÓN DE REINICIO FINAL ----- */
+button:last-of-type {
+  background-color: #28a745;
+}
+
+button:last-of-type:hover {
+  background-color: #1e7e34;
+}
